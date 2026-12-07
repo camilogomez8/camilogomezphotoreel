@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camilo Gómez · Photo Reel</title>
+<meta name="description" content="Concert and city photographs by Camilo Gómez, Bogotá.">
+
+<!-- Vista previa al compartir el enlace (WhatsApp, correo, X, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Camilo Gómez · Photo Reel">
+<meta property="og:description" content="Spin the reel, look through the viewer.">
+<meta property="og:image" content="https://camilogomez8.github.io/camilogomezphotoreel/preview.jpg">
+<meta property="og:url" content="https://camilogomez8.github.io/camilogomezphotoreel/">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  html,body{margin:0;height:100%;background:#141412}
+  iframe{border:0;width:100%;height:100%;display:block}
+</style>
+</head>
+<body>
+<iframe id="reel" title="Camilo Gómez · Photo Reel" allow="autoplay; fullscreen"></iframe>
+<script>
+  // Dirección de la aplicación web de Apps Script (termina en /exec)
+  const EXEC = 'https://script.google.com/macros/s/AKfycbxUwZe4c_WTfZETYiyDlSQDwWkRVyTuXWtAaear7MrZ1h1OhrizHop5qNqwlmFyzLl_/exec';
+  // pasa ?para=Nombre y ?refresh=1 a la aplicación
+  document.getElementById('reel').src = EXEC + location.search;
+</script>
+</body>
+</html>
